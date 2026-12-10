@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.TBDeliveryManager" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/tbg_blue</item>
+        <item name="colorPrimaryDark">@color/tbg_navy</item>
+        <item name="colorAccent">@color/tbg_cyan</item>
+        <item name="android:windowBackground">@color/tbg_navy</item>
+        <item name="android:statusBarColor">@color/tbg_navy</item>
+        <item name="android:navigationBarColor">@color/tbg_navy</item>
+    </style>
+</resources>

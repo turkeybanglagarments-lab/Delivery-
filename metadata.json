@@ -1,0 +1,6 @@
+{
+  "name": "Delivery Management",
+  "description": "Futuristic 3D delivery, shipment tracking, COD collection, and logistics management system for Turkey Bangla Garments Ltd.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

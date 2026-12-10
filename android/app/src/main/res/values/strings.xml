@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Delivery Management</string>
+    <string name="company_name">Turkey Bangla Garments Ltd.</string>
+    <string name="pod_photo_chooser">Capture or Select Delivery Proof Photo</string>
+    <string name="offline_message">Unable to reach your custom HTTPS server. Tap Built-in App below to use the standalone offline-ready app inside this APK, or verify your domain URL.</string>
+    <string name="server_url_label">Optional Custom Server URL (HTTPS)</string>
+    <string name="server_url_hint">https://your-domain.com</string>
+    <string name="connect_save">Connect &amp; Save</string>
+    <string name="use_local_app">Built-in App</string>
+</resources>

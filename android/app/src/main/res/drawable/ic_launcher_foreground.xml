@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Cyan orbital ring -->
+    <path
+        android:pathData="M24,62 C26,42 48,28 70,32 C84,35 90,46 84,58 C78,70 58,78 40,74"
+        android:strokeWidth="2.8"
+        android:strokeColor="#22D3EE"
+        android:fillColor="#00000000" />
+    <!-- TB Monogram -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,41 h22 v6 h-8 v21 h-6 v-21 h-8 z" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M55,41 h13 c5,0 8.5,2.7 8.5,7 c0,2.8 -1.5,5 -4,6 c3.2,0.9 5,3.4 5,6.8 c0,4.5 -3.7,7.2 -9.2,7.2 h-13.3 z M61,46 v5.5 h6.2 c2.1,0 3.3,-1 3.3,-2.8 c0,-1.7 -1.2,-2.7 -3.3,-2.7 z M61,56.5 v6.3 h6.8 c2.3,0 3.6,-1.1 3.6,-3.1 c0,-2 -1.3,-3.2 -3.6,-3.2 z" />
+</vector>
